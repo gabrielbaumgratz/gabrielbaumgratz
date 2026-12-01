@@ -4,7 +4,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=293F76,EE212E,FCEEA8&height=120&section=header" width="100%" alt="Header Wave" />
 
   <!-- CUSTOM GRAPHIC BANNER -->
-  <img src="./banner-v2.png" width="100%" alt="Gabriel Baumgratz Banner" />
+  <img src="./banner-v3.png" width="100%" alt="Gabriel Baumgratz Banner" />
 
   <br><br>
 
@@ -54,11 +54,35 @@
     </thead>
     <tbody>
       <tr>
+        <td><b>AgentScope</b></td>
+        <td>Observability for AI agents: a timeline of every run, loop and failure detection, cost, evals and replay.</td>
+        <td><code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>TypeScript</code></td>
+        <td align="center">
+          <a href="https://github.com/gabrielbaumgratz/agentscope"><b>[ Repository ]</b></a>
+        </td>
+      </tr>
+      <tr>
+        <td><b>LauncherGB</b></td>
+        <td>Apple TV-inspired home screen for Google TV and Android TV: fast, light, no ads and no spyware.</td>
+        <td><code>Java</code> <code>Android TV</code> <code>Google TV</code></td>
+        <td align="center">
+          <a href="https://github.com/gabrielbaumgratz/LauncherGB"><b>[ Repository ]</b></a>
+        </td>
+      </tr>
+      <tr>
         <td><b>MEIFLOW</b></td>
         <td>Mobile application built in React Native for microbusiness management, featuring Firebase Auth, Cloud Firestore, PDF reporting, and state management.</td>
         <td><code>React Native</code> <code>Firebase</code> <code>Firestore</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/MEIFLOW"><b>[ Repository ]</b></a>
+        </td>
+      </tr>
+      <tr>
+        <td><b>TalentScan</b></td>
+        <td>AI résumé analysis with feedback on skills and structure. Group project at PUC Minas.</td>
+        <td><code>JavaScript</code> <code>IA</code></td>
+        <td align="center">
+          <a href="https://github.com/gabrielbaumgratz/talentscan"><b>[ Repository ]</b></a>
         </td>
       </tr>
       <tr>
@@ -70,14 +94,6 @@
         </td>
       </tr>
       <tr>
-        <td><b>monitor-surebets</b></td>
-        <td>Python automated scraper and tracker for algorithmic sports betting arbitrage opportunities.</td>
-        <td><code>Python</code> <code>Web Scraping</code> <code>Data</code></td>
-        <td align="center">
-          <a href="https://github.com/gabrielbaumgratz/monitor-surebets"><b>[ Repository ]</b></a>
-        </td>
-      </tr>
-      <tr>
         <td><b>Baumfinances</b></td>
         <td>Personal financial management web dashboard for transaction logging and cashflow visibility.</td>
         <td><code>JavaScript</code> <code>Fintech</code> <code>Web</code></td>
@@ -86,12 +102,16 @@
         </td>
       </tr>
       <tr>
-        <td><b>Projeto-Laravel-TTS</b></td>
-        <td>Text-to-Speech audio synthesis engine built with Laravel and Blade templates.</td>
-        <td><code>PHP</code> <code>Laravel</code> <code>TTS API</code></td>
-        <td align="center">
-          <a href="https://github.com/gabrielbaumgratz/Projeto-Laravel-Text-to-Speech-Gabriel"><b>[ Repository ]</b></a>
-        </td>
+        <td><b>Coming soon</b></td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><b>Coming soon</b></td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
       </tr>
     </tbody>
   </table>
@@ -102,13 +122,7 @@
   <h2>Metrics &amp; Infographics</h2>
 
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=gabrielbaumgratz&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&icon_color=EE212E" height="155" alt="GitHub Stats" />
-    &nbsp;
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielbaumgratz&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" height="155" alt="Top Languages" />
-  </p>
-
-  <p align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=gabrielbaumgratz&theme=radical&hide_border=true&background=0d1117&ring=38bdf8&fire=EE212E&currStreakLabel=38bdf8" height="142" alt="Commit Streak" />
+    <img src="./stats.en.svg" width="860" alt="GitHub stats and languages" />
   </p>
 
   <br>

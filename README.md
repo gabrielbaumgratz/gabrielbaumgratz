@@ -1,7 +1,7 @@
 <div align="center">
   
   <!-- BANNER GRÁFICO CUSTOMIZADO -->
-  <img src="./banner-v2.png" width="100%" alt="Gabriel Baumgratz Banner" />
+  <img src="./banner-v3.png" width="100%" alt="Gabriel Baumgratz Banner" />
 
   <br><br>
 
@@ -51,11 +51,35 @@
     </thead>
     <tbody>
       <tr>
+        <td><b>AgentScope</b></td>
+        <td>Observabilidade para agentes de IA: linha do tempo de cada execução, detecção de loops e falhas, custo, avaliações e replay.</td>
+        <td><code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>TypeScript</code></td>
+        <td align="center">
+          <a href="https://github.com/gabrielbaumgratz/agentscope"><b>[ Repositório ]</b></a>
+        </td>
+      </tr>
+      <tr>
+        <td><b>LauncherGB</b></td>
+        <td>Tela inicial para Google TV e Android TV inspirada na Apple TV: rápida, leve, sem anúncios nem espionagem.</td>
+        <td><code>Java</code> <code>Android TV</code> <code>Google TV</code></td>
+        <td align="center">
+          <a href="https://github.com/gabrielbaumgratz/LauncherGB"><b>[ Repositório ]</b></a>
+        </td>
+      </tr>
+      <tr>
         <td><b>MEIFLOW</b></td>
         <td>Aplicativo mobile para gestão de pequenos negócios, com autenticação, relatórios em PDF, Context API e sincronização em nuvem.</td>
         <td><code>React Native</code> <code>Firebase</code> <code>Firestore</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/MEIFLOW"><b>[ Repositório ]</b></a>
+        </td>
+      </tr>
+      <tr>
+        <td><b>TalentScan</b></td>
+        <td>Análise de currículos com inteligência artificial, com feedback sobre competências e estrutura. Trabalho em grupo na PUC Minas.</td>
+        <td><code>JavaScript</code> <code>IA</code></td>
+        <td align="center">
+          <a href="https://github.com/gabrielbaumgratz/talentscan"><b>[ Repositório ]</b></a>
         </td>
       </tr>
       <tr>
@@ -67,14 +91,6 @@
         </td>
       </tr>
       <tr>
-        <td><b>monitor-surebets</b></td>
-        <td>Sistema em Python para monitoramento algorítmico, raspagem de dados esportivos e identificação de oportunidades de arbitragem.</td>
-        <td><code>Python</code> <code>Web Scraping</code> <code>Data</code></td>
-        <td align="center">
-          <a href="https://github.com/gabrielbaumgratz/monitor-surebets"><b>[ Repositório ]</b></a>
-        </td>
-      </tr>
-      <tr>
         <td><b>Baumfinances</b></td>
         <td>Aplicação web para controle e organização financeira pessoal com dashboard analítico e acompanhamento de transações.</td>
         <td><code>JavaScript</code> <code>Fintech</code> <code>Web</code></td>
@@ -83,12 +99,16 @@
         </td>
       </tr>
       <tr>
-        <td><b>Projeto-Laravel-TTS</b></td>
-        <td>Serviço de síntese de voz Text-to-Speech (TTS) com processamento de texto e conversão em áudio.</td>
-        <td><code>PHP</code> <code>Laravel</code> <code>TTS API</code></td>
-        <td align="center">
-          <a href="https://github.com/gabrielbaumgratz/Projeto-Laravel-Text-to-Speech-Gabriel"><b>[ Repositório ]</b></a>
-        </td>
+        <td><b>Em breve</b></td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><b>Em breve</b></td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
       </tr>
     </tbody>
   </table>
@@ -99,13 +119,7 @@
   <h2>Métricas &amp; Estatísticas</h2>
 
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=gabrielbaumgratz&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&icon_color=EE212E" height="155" alt="Estatísticas do GitHub" />
-    &nbsp;
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielbaumgratz&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" height="155" alt="Linguagens Mais Utilizadas" />
-  </p>
-
-  <p align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=gabrielbaumgratz&theme=radical&hide_border=true&background=0d1117&ring=38bdf8&fire=EE212E&currStreakLabel=38bdf8" height="142" alt="Streak de Contribuições" />
+    <img src="./stats.svg" width="860" alt="Estatísticas e linguagens do GitHub" />
   </p>
 
   <br>
