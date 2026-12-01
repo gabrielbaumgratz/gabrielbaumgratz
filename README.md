@@ -1,14 +1,14 @@
 <div align="center">
   
   <!-- BANNER GRÁFICO CUSTOMIZADO -->
-  <img src="./banner-v3.png" width="100%" alt="Gabriel Baumgratz Banner" />
+  <img src="./banner-v4.png" width="100%" alt="Gabriel Baumgratz Banner" />
 
   <br><br>
 
   <!-- BOTÕES DAS REDES E PORTFÓLIO NO TOPO -->
   <p>
-    <a href="https://gabrielbaumgratz.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfólio%20&%20Freelas-gabrielbaumgratz.vercel.app-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
+    <a href="https://gabrielbaumgratz.com.br/" target="_blank">
+      <img src="https://img.shields.io/badge/Portfólio%20&%20Freelas-gabrielbaumgratz.com.br-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
     </a>
     &nbsp;
     <a href="https://www.linkedin.com/in/gabriel-baumgratz-a1a733308/" target="_blank">

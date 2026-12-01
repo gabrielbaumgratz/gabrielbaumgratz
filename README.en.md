@@ -4,14 +4,14 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=293F76,EE212E,FCEEA8&height=120&section=header" width="100%" alt="Header Wave" />
 
   <!-- CUSTOM GRAPHIC BANNER -->
-  <img src="./banner-v3.png" width="100%" alt="Gabriel Baumgratz Banner" />
+  <img src="./banner-v4.png" width="100%" alt="Gabriel Baumgratz Banner" />
 
   <br><br>
 
   <!-- TOP BUTTONS -->
   <p>
-    <a href="https://gabrielbaumgratz.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio%20&%20Freelance-gabrielbaumgratz.vercel.app-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <a href="https://gabrielbaumgratz.com.br/" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio%20&%20Freelance-gabrielbaumgratz.com.br-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
     </a>
     &nbsp;
     <a href="https://www.linkedin.com/in/gabriel-baumgratz-a1a733308/" target="_blank">
