@@ -23,7 +23,11 @@ jobs:
         env:
           GH_PROFILE_USER: ${{ github.repository_owner }}
       - run: python scripts/render_heatmap_svg.py
+      - run: python scripts/render_stats_svg.py
+        env:
+          GH_PROFILE_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ github.token }}
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: refresh contribution graph [skip ci]"
-          file_pattern: "data/contributions.json contrib-heatmap.svg"
+          file_pattern: "data/contributions.json contrib-heatmap.svg stats.svg stats.en.svg"
