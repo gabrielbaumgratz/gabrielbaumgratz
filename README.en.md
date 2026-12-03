@@ -23,22 +23,18 @@
     </a>
   </p>
 
-  <br>
-
   <!-- BIO + ASCII PORTRAIT -->
   <table>
     <tr>
-      <td align="center" valign="middle" width="370">
-        <img src="./portrait-ascii.svg" width="350" alt="Gabriel Baumgratz Portrait" />
+      <td align="center" valign="middle" width="210">
+        <img src="./portrait-ascii.svg" width="190" alt="Gabriel Baumgratz Portrait" />
       </td>
-      <td valign="middle" width="480">
+      <td valign="middle" width="560">
         <h2>Gabriel Baumgratz</h2>
         <p><b>Core Stack:</b> React, React Native, Node.js, Python, Tailwind CSS &amp; AI APIs</p>
       </td>
     </tr>
   </table>
-
-  <br>
 
   <!-- REAL GITHUB PROJECTS -->
   <h2>GitHub Projects</h2>
@@ -54,11 +50,35 @@
     </thead>
     <tbody>
       <tr>
+        <td><b>FinSight AI</b></td>
+        <td>Financial-document search with RAG: every answer cites the document, page and exact passage, and the backend verifies citations and numbers.</td>
+        <td><code>Python</code> <code>FastAPI</code> <code>React</code> <code>PostgreSQL</code></td>
+        <td align="center">
+          <a href="https://github.com/gabrielbaumgratz/FinSight-AI"><b>[ Repository ]</b></a>
+        </td>
+      </tr>
+      <tr>
         <td><b>AgentScope</b></td>
         <td>Observability for AI agents: a timeline of every run, loop and failure detection, cost, evals and replay.</td>
         <td><code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>TypeScript</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/agentscope"><b>[ Repository ]</b></a>
+        </td>
+      </tr>
+      <tr>
+        <td><b>BiblioLivre</b></td>
+        <td>Digital library: read public-domain classics in the browser, organize your shelf, rate and write reviews.</td>
+        <td><code>React</code> <code>Node.js</code> <code>MongoDB</code></td>
+        <td align="center">
+          <a href="https://github.com/gabrielbaumgratz/bibliolivre-app"><b>[ Repository ]</b></a>
+        </td>
+      </tr>
+      <tr>
+        <td><b>AutoClip</b></td>
+        <td>Turns long videos and streams into captioned 9:16 clips with title and your brand. Runs on your PC or GitHub Actions.</td>
+        <td><code>Python</code> <code>FFmpeg</code> <code>Gemini</code></td>
+        <td align="center">
+          <a href="https://github.com/gabrielbaumgratz/autoclip"><b>[ Repository ]</b></a>
         </td>
       </tr>
       <tr>
@@ -70,27 +90,11 @@
         </td>
       </tr>
       <tr>
-        <td><b>MEIFLOW</b></td>
-        <td>Mobile application built in React Native for microbusiness management, featuring Firebase Auth, Cloud Firestore, PDF reporting, and state management.</td>
-        <td><code>React Native</code> <code>Firebase</code> <code>Firestore</code></td>
-        <td align="center">
-          <a href="https://github.com/gabrielbaumgratz/MEIFLOW"><b>[ Repository ]</b></a>
-        </td>
-      </tr>
-      <tr>
         <td><b>TalentScan</b></td>
         <td>AI résumé analysis with feedback on skills and structure. Group project at PUC Minas.</td>
         <td><code>JavaScript</code> <code>IA</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/talentscan"><b>[ Repository ]</b></a>
-        </td>
-      </tr>
-      <tr>
-        <td><b>wii-webcam-videogame</b></td>
-        <td>Interactive browser game powered by webcam computer vision and real-time motion gesture controls.</td>
-        <td><code>JavaScript</code> <code>Webcam API</code> <code>Game Dev</code></td>
-        <td align="center">
-          <a href="https://github.com/gabrielbaumgratz/wii-webcam-videogame"><b>[ Repository ]</b></a>
         </td>
       </tr>
       <tr>
@@ -100,18 +104,6 @@
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/Baumfinances"><b>[ Repository ]</b></a>
         </td>
-      </tr>
-      <tr>
-        <td><b>Coming soon</b></td>
-        <td>&nbsp;</td>
-        <td>&nbsp;</td>
-        <td>&nbsp;</td>
-      </tr>
-      <tr>
-        <td><b>Coming soon</b></td>
-        <td>&nbsp;</td>
-        <td>&nbsp;</td>
-        <td>&nbsp;</td>
       </tr>
     </tbody>
   </table>

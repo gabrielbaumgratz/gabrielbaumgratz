@@ -3,8 +3,6 @@
   <!-- BANNER GRÁFICO CUSTOMIZADO -->
   <img src="./banner-v4.png" width="100%" alt="Gabriel Baumgratz Banner" />
 
-  <br><br>
-
   <!-- BOTÕES DAS REDES E PORTFÓLIO NO TOPO -->
   <p>
     <a href="https://gabrielbaumgratz.com.br/" target="_blank">
@@ -20,22 +18,18 @@
     </a>
   </p>
 
-  <br>
-
   <!-- APRESENTAÇÃO + FOTO ASCII -->
   <table>
     <tr>
-      <td align="center" valign="middle" width="370">
-        <img src="./portrait-ascii.svg" width="350" alt="Retrato Gabriel Baumgratz" />
+      <td align="center" valign="middle" width="210">
+        <img src="./portrait-ascii.svg" width="190" alt="Retrato Gabriel Baumgratz" />
       </td>
-      <td valign="middle" width="480">
+      <td valign="middle" width="560">
         <h2>Gabriel Baumgratz</h2>
         <p><b>Stack Principal:</b> React, React Native, Node.js, Python, Tailwind CSS &amp; APIs de IA</p>
       </td>
     </tr>
   </table>
-
-  <br>
 
   <!-- PROJETOS REAIS DO GITHUB -->
   <h2>Projetos no GitHub</h2>
@@ -51,11 +45,35 @@
     </thead>
     <tbody>
       <tr>
+        <td><b>FinSight AI</b></td>
+        <td>Pesquisa em relatórios financeiros com RAG: cada resposta cita o documento, a página e o trecho exato, e o backend confere citações e números.</td>
+        <td><code>Python</code> <code>FastAPI</code> <code>React</code> <code>PostgreSQL</code></td>
+        <td align="center">
+          <a href="https://github.com/gabrielbaumgratz/FinSight-AI"><b>[ Repositório ]</b></a>
+        </td>
+      </tr>
+      <tr>
         <td><b>AgentScope</b></td>
         <td>Observabilidade para agentes de IA: linha do tempo de cada execução, detecção de loops e falhas, custo, avaliações e replay.</td>
         <td><code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>TypeScript</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/agentscope"><b>[ Repositório ]</b></a>
+        </td>
+      </tr>
+      <tr>
+        <td><b>BiblioLivre</b></td>
+        <td>Biblioteca digital: leia clássicos de domínio público no navegador, organize sua estante, avalie e escreva resenhas.</td>
+        <td><code>React</code> <code>Node.js</code> <code>MongoDB</code></td>
+        <td align="center">
+          <a href="https://github.com/gabrielbaumgratz/bibliolivre-app"><b>[ Repositório ]</b></a>
+        </td>
+      </tr>
+      <tr>
+        <td><b>AutoClip</b></td>
+        <td>Cortes verticais 9:16 de vídeos longos e lives, com legenda, título e a sua marca. Roda no seu PC ou no GitHub Actions.</td>
+        <td><code>Python</code> <code>FFmpeg</code> <code>Gemini</code></td>
+        <td align="center">
+          <a href="https://github.com/gabrielbaumgratz/autoclip"><b>[ Repositório ]</b></a>
         </td>
       </tr>
       <tr>
@@ -67,27 +85,11 @@
         </td>
       </tr>
       <tr>
-        <td><b>MEIFLOW</b></td>
-        <td>Aplicativo mobile para gestão de pequenos negócios, com autenticação, relatórios em PDF, Context API e sincronização em nuvem.</td>
-        <td><code>React Native</code> <code>Firebase</code> <code>Firestore</code></td>
-        <td align="center">
-          <a href="https://github.com/gabrielbaumgratz/MEIFLOW"><b>[ Repositório ]</b></a>
-        </td>
-      </tr>
-      <tr>
         <td><b>TalentScan</b></td>
         <td>Análise de currículos com inteligência artificial, com feedback sobre competências e estrutura. Trabalho em grupo na PUC Minas.</td>
         <td><code>JavaScript</code> <code>IA</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/talentscan"><b>[ Repositório ]</b></a>
-        </td>
-      </tr>
-      <tr>
-        <td><b>wii-webcam-videogame</b></td>
-        <td>Jogo interativo no navegador controlado por visão computacional e detecção de movimento em tempo real via webcam.</td>
-        <td><code>JavaScript</code> <code>Webcam API</code> <code>Game Dev</code></td>
-        <td align="center">
-          <a href="https://github.com/gabrielbaumgratz/wii-webcam-videogame"><b>[ Repositório ]</b></a>
         </td>
       </tr>
       <tr>
@@ -97,18 +99,6 @@
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/Baumfinances"><b>[ Repositório ]</b></a>
         </td>
-      </tr>
-      <tr>
-        <td><b>Em breve</b></td>
-        <td>&nbsp;</td>
-        <td>&nbsp;</td>
-        <td>&nbsp;</td>
-      </tr>
-      <tr>
-        <td><b>Em breve</b></td>
-        <td>&nbsp;</td>
-        <td>&nbsp;</td>
-        <td>&nbsp;</td>
       </tr>
     </tbody>
   </table>
