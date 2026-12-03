@@ -51,39 +51,39 @@
     <tbody>
       <tr>
         <td><b>FinSight AI</b></td>
-        <td>Financial-document search with RAG: every answer cites the document, page and exact passage, and the backend verifies citations and numbers.</td>
-        <td><code>Python</code> <code>FastAPI</code> <code>React</code> <code>PostgreSQL</code></td>
+        <td>RAG platform for financial-document analysis: pgvector embeddings, passage reranking and answers citing document, page and exact excerpt. The backend verifies citations and figures before display. UI in PT, EN and ES, with 61 automated tests.</td>
+        <td><code>Python</code> <code>FastAPI</code> <code>React</code> <code>PostgreSQL</code> <code>pgvector</code> <code>RAG</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/FinSight-AI"><b>[ Repository ]</b></a>
         </td>
       </tr>
       <tr>
         <td><b>AgentScope</b></td>
-        <td>Observability for AI agents: a timeline of every run, loop and failure detection, cost, evals and replay.</td>
-        <td><code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>TypeScript</code></td>
+        <td>Observability for AI agents: per-run traces, detection of loops, failures and cost anomalies, automatic evals and replay. FastAPI API with SQLAlchemy and Alembic, Next.js dashboard, Python and TypeScript SDKs, OTLP ingestion, role-based access control and 90+ tests.</td>
+        <td><code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>TypeScript</code> <code>OpenTelemetry</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/agentscope"><b>[ Repository ]</b></a>
         </td>
       </tr>
       <tr>
         <td><b>BiblioLivre</b></td>
-        <td>Digital library: read public-domain classics in the browser, organize your shelf, rate and write reviews.</td>
-        <td><code>React</code> <code>Node.js</code> <code>MongoDB</code></td>
+        <td>Full-stack digital library: in-browser reader for public-domain books (PDF.js), personal shelf, ratings and reviews with privacy controls. React 19 and Vite front end, Express REST API on MongoDB, JWT and bcrypt auth, with data from Open Library and Internet Archive.</td>
+        <td><code>React</code> <code>Vite</code> <code>Tailwind</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/bibliolivre-app"><b>[ Repository ]</b></a>
         </td>
       </tr>
       <tr>
         <td><b>AutoClip</b></td>
-        <td>Turns long videos and streams into captioned 9:16 clips with title and your brand. Runs on your PC or GitHub Actions.</td>
-        <td><code>Python</code> <code>FFmpeg</code> <code>Gemini</code></td>
+        <td>Python pipeline that turns long videos and livestreams into 9:16 vertical clips with captions, title and branding. Integrates yt-dlp, FFmpeg, OpenCV and Gemini, and runs locally or on GitHub Actions.</td>
+        <td><code>Python</code> <code>FFmpeg</code> <code>OpenCV</code> <code>yt-dlp</code> <code>Gemini</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/autoclip"><b>[ Repository ]</b></a>
         </td>
       </tr>
       <tr>
         <td><b>LauncherGB</b></td>
-        <td>Apple TV-inspired home screen for Google TV and Android TV: fast, light, no ads and no spyware.</td>
+        <td>Native Java launcher for Google TV and Android TV (TCL, Xiaomi, Sony), with an Apple TV-inspired interface, unified sports tabs and no ads or spyware.</td>
         <td><code>Java</code> <code>Android TV</code> <code>Google TV</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/LauncherGB"><b>[ Repository ]</b></a>
@@ -91,8 +91,8 @@
       </tr>
       <tr>
         <td><b>TalentScan</b></td>
-        <td>AI résumé analysis with feedback on skills and structure. Group project at PUC Minas.</td>
-        <td><code>JavaScript</code> <code>IA</code></td>
+        <td>Automatic résumé analysis with AI, giving feedback on skills and structure. Interdisciplinary project by a team of 4 at PUC Minas, aligned with SDG 8.</td>
+        <td><code>JavaScript</code> <code>AI</code> <code>Teamwork</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/talentscan"><b>[ Repository ]</b></a>
         </td>
