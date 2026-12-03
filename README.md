@@ -3,21 +3,6 @@
   <!-- BANNER GRÁFICO CUSTOMIZADO -->
   <img src="./banner-v4.png" width="100%" alt="Gabriel Baumgratz Banner" />
 
-  <!-- BOTÕES DAS REDES E PORTFÓLIO NO TOPO -->
-  <p>
-    <a href="https://gabrielbaumgratz.com.br/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfólio%20&%20Freelas-gabrielbaumgratz.com.br-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
-    </a>
-    &nbsp;
-    <a href="https://www.linkedin.com/in/gabriel-baumgratz-a1a733308/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Gabriel%20Baumgratz-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    &nbsp;
-    <a href="http://instagram.com/gabriel.baumgratz" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-@gabriel.baumgratz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-    </a>
-  </p>
-
   <!-- APRESENTAÇÃO + FOTO ASCII -->
   <table>
     <tr>
@@ -27,6 +12,9 @@
       <td valign="middle" width="560">
         <h2>Gabriel Baumgratz</h2>
         <p><b>Stack Principal:</b> React, React Native, Node.js, Python, Tailwind CSS &amp; APIs de IA</p>
+        <p><a href="https://gabrielbaumgratz.com.br/" target="_blank"><img src="https://img.shields.io/badge/gabrielbaumgratz.com.br-238636?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPHBhdGggZD0iTTIgMTJoMjAiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4%3D&style=for-the-badge" alt="Portfólio" /></a>
+          <a href="https://www.linkedin.com/in/gabriel-baumgratz-a1a733308/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn" /></a>
+          <a href="http://instagram.com/gabriel.baumgratz" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white&style=for-the-badge" alt="Instagram" /></a></p>
       </td>
     </tr>
   </table>
@@ -118,8 +106,6 @@
   <h3>Atividade de Contribuições</h3>
 
   <img src="./contrib-heatmap.svg" width="860" alt="Heatmap Animado de Atividade" />
-
-  <br><br>
 
   <!-- TECNOLOGIAS E FERRAMENTAS -->
   <h2>Tecnologias &amp; Habilidades</h2>
