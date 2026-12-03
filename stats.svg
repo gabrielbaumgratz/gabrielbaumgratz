@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="860" height="250" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
 <rect width="860" height="250" rx="8" fill="#dcd4c0"/>
-<text x="32" y="60" font-size="40" font-weight="700" fill="#183020">558</text>
+<text x="32" y="60" font-size="40" font-weight="700" fill="#183020">572</text>
 <text x="32" y="84" font-size="14" fill="#3d5243">Contribuições no último ano</text>
 <text x="308" y="60" font-size="40" font-weight="700" fill="#183020">64 dias</text>
 <text x="308" y="84" font-size="14" fill="#3d5243">Sequência atual</text>
 <text x="584" y="60" font-size="40" font-weight="700" fill="#183020">64 dias</text>
 <text x="584" y="84" font-size="14" fill="#3d5243">Maior sequência no ano</text>
 <text x="32" y="130" font-size="14" font-weight="600" fill="#183020">Linguagens nos repositórios públicos</text>
-<rect x="32.0" y="146" width="244.4" height="16" fill="#183020" opacity="1.00"/>
+<rect x="32.0" y="146" width="246.3" height="16" fill="#183020" opacity="1.00"/>
 <rect x="32" y="185" width="12" height="12" fill="#183020" opacity="1.00"/>
-<text x="52" y="196" font-size="14" fill="#183020">Python 30.8%</text>
-<rect x="278.4" y="146" width="224.1" height="16" fill="#183020" opacity="0.84"/>
+<text x="52" y="196" font-size="14" fill="#183020">Python 31.0%</text>
+<rect x="280.3" y="146" width="221.0" height="16" fill="#183020" opacity="0.84"/>
 <rect x="308" y="185" width="12" height="12" fill="#183020" opacity="0.84"/>
-<text x="328" y="196" font-size="14" fill="#183020">Java 28.2%</text>
-<rect x="504.5" y="146" width="160.7" height="16" fill="#183020" opacity="0.68"/>
+<text x="328" y="196" font-size="14" fill="#183020">Java 27.8%</text>
+<rect x="503.3" y="146" width="158.5" height="16" fill="#183020" opacity="0.68"/>
 <rect x="584" y="185" width="12" height="12" fill="#183020" opacity="0.68"/>
-<text x="604" y="196" font-size="14" fill="#183020">JavaScript 20.3%</text>
-<rect x="667.2" y="146" width="130.6" height="16" fill="#183020" opacity="0.52"/>
+<text x="604" y="196" font-size="14" fill="#183020">JavaScript 20.0%</text>
+<rect x="663.7" y="146" width="134.5" height="16" fill="#183020" opacity="0.52"/>
 <rect x="32" y="213" width="12" height="12" fill="#183020" opacity="0.52"/>
-<text x="52" y="224" font-size="14" fill="#183020">TypeScript 16.6%</text>
-<rect x="799.8" y="146" width="20.2" height="16" fill="#183020" opacity="0.36"/>
+<text x="52" y="224" font-size="14" fill="#183020">TypeScript 17.0%</text>
+<rect x="800.2" y="146" width="19.9" height="16" fill="#183020" opacity="0.36"/>
 <rect x="308" y="213" width="12" height="12" fill="#183020" opacity="0.36"/>
-<text x="328" y="224" font-size="14" fill="#183020">CSS 2.8%</text>
-<rect x="822.0" y="146" width="4.0" height="16" fill="#183020" opacity="0.20"/>
+<text x="328" y="224" font-size="14" fill="#183020">CSS 2.7%</text>
+<rect x="822.1" y="146" width="3.9" height="16" fill="#183020" opacity="0.20"/>
 <rect x="584" y="213" width="12" height="12" fill="#183020" opacity="0.20"/>
 <text x="604" y="224" font-size="14" fill="#183020">HTML 0.7%</text>
 </svg>
