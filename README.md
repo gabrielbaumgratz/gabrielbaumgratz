@@ -46,7 +46,7 @@
     <tbody>
       <tr>
         <td><b>FinSight AI</b></td>
-        <td>Plataforma de RAG para análise de documentos financeiros: embeddings com pgvector, reordenação dos trechos e respostas que citam documento, página e trecho exato. O backend verifica citações e números antes de exibir. Interface em PT, EN e ES, com 61 testes automatizados.</td>
+        <td>Responde perguntas sobre relatórios financeiros mostrando de qual página veio cada informação. Usa IA com busca nos documentos (RAG) e confere citações e números antes de exibir. Feito com Python, FastAPI, React e PostgreSQL.</td>
         <td><code>Python</code> <code>FastAPI</code> <code>React</code> <code>PostgreSQL</code> <code>pgvector</code> <code>RAG</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/FinSight-AI"><b>[ Repositório ]</b></a>
@@ -54,7 +54,7 @@
       </tr>
       <tr>
         <td><b>AgentScope</b></td>
-        <td>Observabilidade para agentes de IA: trace de cada execução, detecção de loops, falhas e anomalias de custo, avaliações automáticas e replay. API FastAPI com SQLAlchemy e Alembic, dashboard em Next.js, SDKs em Python e TypeScript, ingestão OTLP, controle de acesso por papéis e mais de 90 testes.</td>
+        <td>Mostra o que um agente de IA fez em cada execução (passos, custo e erros) e avisa quando ele entra em loop ou falha. Painel web com API em Python (FastAPI), Next.js e SDKs em Python e TypeScript.</td>
         <td><code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>TypeScript</code> <code>OpenTelemetry</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/agentscope"><b>[ Repositório ]</b></a>
@@ -62,7 +62,7 @@
       </tr>
       <tr>
         <td><b>BiblioLivre</b></td>
-        <td>Biblioteca digital full stack: leitor de livros de domínio público no navegador (PDF.js), estante pessoal, notas e resenhas com controle de privacidade. Front em React 19 e Vite, API REST em Express com MongoDB, autenticação JWT e bcrypt, e dados do Open Library e Internet Archive.</td>
+        <td>Biblioteca online para ler clássicos de domínio público no navegador, montar sua estante, dar nota e escrever resenhas. Aplicação full stack com React, Node.js, Express e MongoDB.</td>
         <td><code>React</code> <code>Vite</code> <code>Tailwind</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/bibliolivre-app"><b>[ Repositório ]</b></a>
@@ -70,7 +70,7 @@
       </tr>
       <tr>
         <td><b>AutoClip</b></td>
-        <td>Pipeline em Python que converte vídeos longos e lives em cortes verticais 9:16 com legenda, título e marca. Integra yt-dlp, FFmpeg, OpenCV e Gemini, e roda no computador ou no GitHub Actions.</td>
+        <td>Transforma vídeos longos e lives em cortes verticais para Reels, Shorts e TikTok, com legenda e título automáticos. Automação em Python com FFmpeg, OpenCV e IA (Gemini).</td>
         <td><code>Python</code> <code>FFmpeg</code> <code>OpenCV</code> <code>yt-dlp</code> <code>Gemini</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/autoclip"><b>[ Repositório ]</b></a>
@@ -78,7 +78,7 @@
       </tr>
       <tr>
         <td><b>LauncherGB</b></td>
-        <td>Launcher nativo em Java para Google TV e Android TV (TCL, Xiaomi, Sony), com interface inspirada na Apple TV, abas de esportes unificadas e sem anúncios nem spyware.</td>
+        <td>Tela inicial para TVs com Google TV e Android TV, inspirada na Apple TV: mais leve, sem anúncios e com todos os esportes em uma aba. App Android nativo em Java.</td>
         <td><code>Java</code> <code>Android TV</code> <code>Google TV</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/LauncherGB"><b>[ Repositório ]</b></a>
@@ -86,7 +86,7 @@
       </tr>
       <tr>
         <td><b>TalentScan</b></td>
-        <td>Análise automática de currículos com IA, com feedback sobre competências e estrutura. Projeto interdisciplinar em equipe de 4 pessoas na PUC Minas, alinhado à ODS 8.</td>
+        <td>Analisa currículos com inteligência artificial e sugere melhorias em competências e estrutura. Projeto em equipe de 4 pessoas na PUC Minas.</td>
         <td><code>JavaScript</code> <code>IA</code> <code>Trabalho em equipe</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/talentscan"><b>[ Repositório ]</b></a>
@@ -94,7 +94,7 @@
       </tr>
       <tr>
         <td><b>Baumfinances</b></td>
-        <td>PWA de controle financeiro pessoal, instalável no iPhone e no desktop. React 18 sem bibliotecas de UI nem de gráficos: gráfico em arco desenhado à mão em SVG, gestos de deslizar para editar e excluir, modal no estilo iOS e persistência local com localStorage.</td>
+        <td>App de controle financeiro pessoal que funciona no celular e no computador, com gráfico, gestos de deslizar e dados salvos no próprio aparelho. Progressive Web App (PWA) em React.</td>
         <td><code>React</code> <code>PWA</code> <code>SVG</code> <code>localStorage</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/Baumfinances"><b>[ Repositório ]</b></a>
