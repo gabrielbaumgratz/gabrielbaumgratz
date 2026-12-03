@@ -1838,14 +1838,14 @@
     },
     {
       "date": "2026-12-02",
-      "count": 21,
-      "level": 3
+      "count": 23,
+      "level": 4
     },
     {
       "date": "2026-12-03",
-      "count": 4,
+      "count": 5,
       "level": 1
     }
   ],
-  "total": 553
+  "total": 556
 }
