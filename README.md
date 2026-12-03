@@ -94,8 +94,8 @@
       </tr>
       <tr>
         <td><b>Baumfinances</b></td>
-        <td>Aplicação web para controle e organização financeira pessoal com dashboard analítico e acompanhamento de transações.</td>
-        <td><code>JavaScript</code> <code>Fintech</code> <code>Web</code></td>
+        <td>PWA de controle financeiro pessoal, instalável no iPhone e no desktop. React 18 sem bibliotecas de UI nem de gráficos: gráfico em arco desenhado à mão em SVG, gestos de deslizar para editar e excluir, modal no estilo iOS e persistência local com localStorage.</td>
+        <td><code>React</code> <code>PWA</code> <code>SVG</code> <code>localStorage</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/Baumfinances"><b>[ Repositório ]</b></a>
         </td>

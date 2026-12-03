@@ -99,8 +99,8 @@
       </tr>
       <tr>
         <td><b>Baumfinances</b></td>
-        <td>Personal financial management web dashboard for transaction logging and cashflow visibility.</td>
-        <td><code>JavaScript</code> <code>Fintech</code> <code>Web</code></td>
+        <td>Personal-finance PWA, installable on iPhone and desktop. React 18 with no UI or charting libraries: a hand-drawn SVG arc chart, swipe gestures to edit and delete, an iOS-style modal and local persistence with localStorage.</td>
+        <td><code>React</code> <code>PWA</code> <code>SVG</code> <code>localStorage</code></td>
         <td align="center">
           <a href="https://github.com/gabrielbaumgratz/Baumfinances"><b>[ Repository ]</b></a>
         </td>
