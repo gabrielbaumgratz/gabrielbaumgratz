@@ -30,4 +30,4 @@ jobs:
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: refresh contribution graph [skip ci]"
-          file_pattern: "data/contributions.json contrib-heatmap.svg stats.svg stats.en.svg"
+          file_pattern: "data/contributions.json contrib-heatmap.svg stats.svg stats.en.svg contrib-heatmap-mobile.svg stats-mobile.svg stats.en-mobile.svg"

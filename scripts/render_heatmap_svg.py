@@ -11,6 +11,22 @@ OUT_SVG = os.path.join(os.path.dirname(__file__), "..", "contrib-heatmap.svg")
 # Green level progression
 COLORS = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]
 
+def render_mobile(days, total, username):
+    """Narrow version (last 26 weeks) so it stays legible on phones."""
+    recent = days[max((len(days) - 1) // 7 - 25, 0) * 7:]
+    rects = "".join(
+        f'<rect x="{19 + (i // 7) * 14}" y="{58 + (i % 7) * 14}" width="11" height="11" rx="2" '
+        f'fill="{COLORS[min(max(d.get("level", 0), 0), 4)]}"/>'
+        for i, d in enumerate(recent))
+    return (
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 166" width="400" height="166" '
+        'font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#8b949e">'
+        '<rect width="400" height="166" rx="6" fill="#0d1117" stroke="#30363d"/>'
+        f'<text x="19" y="26">{username}@github</text>'
+        f'<text x="19" y="46"><tspan fill="#58a6ff" font-weight="bold">{total:,}</tspan> contributions / year</text>'
+        f'{rects}</svg>')
+
+
 def main():
     if not os.path.exists(IN_PATH):
         print(f"File {IN_PATH} not found.")
@@ -91,6 +107,8 @@ def main():
 
     with open(OUT_SVG, "w", encoding="utf-8") as f:
         f.write(svg_content)
+    with open(OUT_SVG.replace(".svg", "-mobile.svg"), "w", encoding="utf-8") as f:
+        f.write(render_mobile(days, total, username))
     print(f"Heatmap rendered to {OUT_SVG}")
 
 if __name__ == "__main__":

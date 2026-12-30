@@ -85,12 +85,46 @@ def render(labels, total, current, longest, langs):
     return "\n".join(parts)
 
 
+def render_mobile(labels, total, current, longest, langs):
+    """Compact layout for phones: numbers in a row, languages in two columns."""
+    *titles, unit, lang_title = labels
+    values = [f"{total}", f"{current} {unit}", f"{longest} {unit}"]
+    short = ("contribuições", "sequência atual", "maior sequência") if unit == "dias" else (
+        "contributions", "current streak", "longest streak")
+    height = 146 + 24 * ((len(langs) + 1) // 2)
+    parts = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 {height}" width="400" height="{height}" '
+        'font-family="\'Segoe UI\', Helvetica, Arial, sans-serif">',
+        f'<rect width="400" height="{height}" rx="8" fill="{PAPER}"/>',
+    ]
+    for i, (title, value) in enumerate(zip(titles, values)):
+        x = 20 + i * 128
+        parts.append(f'<text x="{x}" y="44" font-size="28" font-weight="700" fill="{INK}">{value}</text>')
+        parts.append(f'<text x="{x}" y="64" font-size="12" fill="{SOFT}">{short[i]}</text>')
+    parts.append(f'<text x="20" y="96" font-size="13" font-weight="600" fill="{INK}">{lang_title}</text>')
+    x = 20.0
+    shown = sum(p for _, p in langs) or 1
+    for i, (name, pct) in enumerate(langs):
+        opacity = 1 - i * 0.16
+        width = 360 * pct / shown
+        parts.append(f'<rect x="{x:.1f}" y="108" width="{max(width - 2, 1):.1f}" height="12" '
+                     f'fill="{INK}" opacity="{opacity:.2f}"/>')
+        x += width
+        lx, ly = 20 + (i % 2) * 190, 144 + (i // 2) * 24
+        parts.append(f'<rect x="{lx}" y="{ly - 11}" width="12" height="12" fill="{INK}" opacity="{opacity:.2f}"/>')
+        parts.append(f'<text x="{lx + 20}" y="{ly}" font-size="14" fill="{INK}">{name} {pct:.1f}%</text>')
+    parts.append("</svg>")
+    return "\n".join(parts)
+
+
 def main():
     with open(os.path.join(ROOT, "data", "contributions.json"), encoding="utf-8") as f:
         data = json.load(f)
     current, longest = streaks(data["days"], date.today().isoformat())
     langs = languages()
     for name, labels in TEXTS.items():
+        with open(os.path.join(ROOT, name.replace(".svg", "-mobile.svg")), "w", encoding="utf-8", newline="\n") as f:
+            f.write(render_mobile(labels, data["total"], current, longest, langs))
         with open(os.path.join(ROOT, name), "w", encoding="utf-8", newline="\n") as f:
             f.write(render(labels, data["total"], current, longest, langs))
 
