@@ -1833,14 +1833,14 @@
     },
     {
       "date": "2026-12-29",
-      "count": 10,
+      "count": 13,
       "level": 1
     },
     {
       "date": "2026-12-30",
-      "count": 0,
-      "level": 0
+      "count": 2,
+      "level": 1
     }
   ],
-  "total": 988
+  "total": 993
 }
